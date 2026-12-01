@@ -1,0 +1,1 @@
+pid=9056;tid=6164;tid2=6164;affinity=0x4;qpcFreq=10000000;qpcStart=100641882482;qpcEnd=100741888425;elapsedMs=10000;threadCpuMs=9578

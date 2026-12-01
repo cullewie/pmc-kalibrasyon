@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WindowsPerformanceRecorder Version="1.0">
+  <Profiles>
+    <SystemCollector Id="SC_PMC" Name="NT Kernel Logger">
+      <BufferSize Value="1024"/>
+      <Buffers Value="64"/>
+    </SystemCollector>
+    <SystemProvider Id="SP_PMC">
+      <Keywords>
+        <Keyword Value="ProcessThread"/>
+        <Keyword Value="Loader"/>
+        <Keyword Value="CSwitch"/>
+      </Keywords>
+    </SystemProvider>
+    <HardwareCounter Id="HC_PMC" Strict="true">
+      <Counters>
+        <Counter Value="TotalCycles"/>
+        <Counter Value="InstructionRetired"/>
+      </Counters>
+      <Events>
+        <Event Value="CSwitch"/>
+      </Events>
+    </HardwareCounter>
+    <Profile Id="PmcCal.Verbose.File" Name="PmcCal" Description="PMC calibration: TotalCycles and InstructionRetired on CSwitch" LoggingMode="File" DetailLevel="Verbose">
+      <Collectors>
+        <SystemCollectorId Value="SC_PMC">
+          <SystemProviderId Value="SP_PMC"/>
+          <HardwareCounterId Value="HC_PMC"/>
+        </SystemCollectorId>
+      </Collectors>
+    </Profile>
+    <Profile Id="PmcCal.Verbose.Memory" Name="PmcCal" Description="PMC calibration: TotalCycles and InstructionRetired on CSwitch" LoggingMode="Memory" DetailLevel="Verbose">
+      <Collectors>
+        <SystemCollectorId Value="SC_PMC">
+          <SystemProviderId Value="SP_PMC"/>
+          <HardwareCounterId Value="HC_PMC"/>
+        </SystemCollectorId>
+      </Collectors>
+    </Profile>
+  </Profiles>
+</WindowsPerformanceRecorder>

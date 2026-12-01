@@ -1,0 +1,33 @@
+﻿Paired Pmc+CSwitch (same ts, Pmc.ThreadID = New TID): 50218
+Pmc without CSwitch: 0, pairing mismatch: 0
+CSwitch without Pmc: 137, last such ts_us: 28480
+Counter decreases per CPU: none
+TID 6164 switch-ins per CPU: cpu2=644
+TID 6164 on-CPU total us: 10129154, intervals: 644, in/out on different CPU: 0
+CPU 2 rows: 7253 -> C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361\cpu2-pmc.csv
+TID 6164 intervals -> C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361\tid6164-intervals.csv
+Mark and PmcCorruptionStatus events:
+Mark,     276772, cal-idle1-start
+Mark,    3329960, cal-load-start-LP2
+Mark,   14547056, cal-load-end
+Mark,   17620584, cal-idle2-end
+Mark,   17693359, Wpr_Initiated_Rundown
+PmcCorruptionStatus,   18082700, 0, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082700, 1, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082700, 2, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082700, 3, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082700, 4, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082700, 5, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 6, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 7, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 8, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 9, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 10, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 11, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082701, 12, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082702, 13, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082702, 14, 2, 25 0, 19 0
+PmcCorruptionStatus,   18082702, 15, 2, 25 0, 19 0
+Mark,   18090186, General
+Mark,   18090187, No description provided
+Mark,   18090187, PmcCal

@@ -1,0 +1,14 @@
+﻿CPU2 rows: 7253; adjacency (new_tid of row i = old_tid of row i+1): ok 7252, bad 0
+Phase idle1 [277705 .. 3284035 us], length 3006330 us, intervals crossing the edge (not counted): 2
+  tid6164   none
+  idle(0)   n=   800  us=   2960484  instr=      12949308  cycles=      24465027
+  other     n=   892  us=     44864  instr=     214391863  cycles=     229127687
+Phase load [4458000 .. 14456800 us], length 9998800 us, intervals crossing the edge (not counted): 2
+  tid6164   n=   601  us=   9952437  instr=  219382082428  cycles=   53946301697
+  idle(0)   none
+  other     n=   658  us=     36412  instr=     298283003  cycles=     197328337
+Phase idle2 [14650000 .. 17550000 us], length 2900000 us, intervals crossing the edge (not counted): 2
+  tid6164   none
+  idle(0)   n=  1034  us=   2770473  instr=      13009040  cycles=      25469890
+  other     n=  1079  us=     51039  instr=     193274928  cycles=     259329874
+Load phase, other owners on CPU2 (tid: us): 6584: 28722, 1848: 7272, 2592: 314, 9020: 100, 8716: 4

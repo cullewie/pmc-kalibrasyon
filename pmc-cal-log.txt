@@ -1,0 +1,66 @@
+﻿11:56:21.546  qpc=100575689355  pmc-kalibrasyon.ps1 v3, mode Record, LP 2, LoadSec 10, IdleSec 3
+11:56:21.562  qpc=100575844506  PowerShell 5.1.26100.10068, edition Desktop, 64-bit process True
+11:56:21.568  qpc=100575905859  Admin: True
+11:56:21.684  qpc=100577066161  Windows: Microsoft Windows 11 Pro, version 10.0.26300, build 26300
+11:56:21.712  qpc=100577344583  Windows display version 26H2, UBR 10075
+11:56:22.919  qpc=100589416782  CPU: AMD Ryzen 7 9800X3D 8-Core Processor | AMD64 Family 26 Model 68 Stepping 0 (information only, no model check)
+11:56:22.935  qpc=100589575737  DeviceGuard (information only): VBS status 2, services configured 2, services running 2 (2 = HVCI)
+11:56:22.936  qpc=100589585833  Logical processors: 16, target LP: 2
+11:56:22.938  qpc=100589600863  QPC frequency: 10000000, high resolution True
+11:56:22.948  qpc=100589706766  TID API: [AppDomain]::GetCurrentThreadId() = 6340, in native thread list of this process: True (ManagedThreadId 16 is not used)
+11:56:22.953  qpc=100589756836  wpr: C:\WINDOWS\system32\wpr.exe
+11:56:23.110  qpc=100591327461  NT Kernel Logger [before]: stopped (session list ok True, exit 0 (0x00000000), listed False; logman query "NT Kernel Logger" -ets exit -2144337918 (0x80300002))
+11:56:23.224  qpc=100592460646  ETW sessions: 27; names with WPR (case-sensitive): none
+11:56:23.258  qpc=100592802367  wpr -status (default instance) exit 0 (0x00000000) (information only): Microsoft Windows Performance Recorder Version 10.0.26100 (CoreSystem) | Copyright (c) 2024 Microsoft Corporation. All rights reserved. | WPR is not recording
+11:56:23.294  qpc=100593163130  WPR instance PmcCal-b3641361 [before]: not-recording (wpr -status -instancename exit 0 (0x00000000): Microsoft Windows Performance Recorder Version 10.0.26100 (CoreSystem) | Copyright (c) 2024 Microsoft Corporation. All rights reserved. | WPR is not recording)
+11:56:23.310  qpc=100593324313  wpr -pmcsessions exit 0 (0x00000000), state free: No PMC profile sources are being used.
+11:56:23.324  qpc=100593462460  wpr -pmcsources exit 0 (0x00000000), lines 22
+11:56:23.326  qpc=100593489075  PMU: Maximum selectable profile sources: 6.
+11:56:23.328  qpc=100593501593  PMU source TotalCycles: listed (19 TotalCycles                         65536  4096 2147483647)
+11:56:23.328  qpc=100593509567  PMU source InstructionRetired: listed (25 InstructionRetired                  65536  4096 2147483647)
+11:56:23.342  qpc=100593646493  wpr -help advanced exit 0 (0x00000000), -instancename listed: True
+11:56:23.366  qpc=100593882791  FACEIT processes: 0 (), running FACEIT services: 0 ()
+11:56:23.430  qpc=100594529595  xperf: not found
+11:56:23.431  qpc=100594535067  wpa: not found
+11:56:23.470  qpc=100594925000  Profile XML (in memory): parsed, design check passed
+11:56:23.471  qpc=100594930510  Problems: none
+11:56:23.494  qpc=100595163437  Run folder: C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361, WPR instance PmcCal-b3641361
+11:56:23.510  qpc=100595327729  Profile XML (file): parsed, design check passed
+11:56:23.548  qpc=100595703137  wpr -profiles exit 0 (0x00000000): Microsoft Windows Performance Recorder Version 10.0.26100 (CoreSystem) | Copyright (c) 2024 Microsoft Corporation. All rights reserved. | PmcCal                      PMC calibration: TotalCycles and InstructionRetired on CSwitch
+11:56:23.560  qpc=100595826042  Own affinity before: 0xFFFF
+11:56:23.751  qpc=100597737362  wpr -start exit 0 (0x00000000): 
+11:56:23.868  qpc=100598908411  ETW sessions new after start: WPR_initiated_PmcCal-b3641361_WPR System Collector; own candidates: WPR_initiated_PmcCal-b3641361_WPR System Collector (list ok True)
+11:56:23.933  qpc=100599552042  WPR instance PmcCal-b3641361 [after start]: recording (wpr -status -instancename exit 0 (0x00000000): Microsoft Windows Performance Recorder Version 10.0.26100 (CoreSystem) | Copyright (c) 2024 Microsoft Corporation. All rights reserved. | WPR recording is in progress... | Time since start	: 00:00:00 | Dropped event		: 0 | Logging mode		: File)
+11:56:23.934  qpc=100599562274  recordingStarted True. This does not prove that counter data is in the ETL.
+11:56:23.990  qpc=100600127364  marker cal-idle1-start qpcBefore=100599629508 qpcAfter=100600096799 exit 0 (0x00000000): 
+11:56:27.040  qpc=100630629777  marker cal-load-start-LP2 qpcBefore=100630142940 qpcAfter=100630628872 exit 0 (0x00000000): 
+11:56:27.080  qpc=100631029782  Own affinity restored after spawn: 0xFFFF
+11:56:27.084  qpc=100631062048  Load PID 9056, process affinity 0x4, expected 0x4 (affinity only; CPU placement must be checked in the ETL)
+11:56:38.258  qpc=100742800666  marker cal-load-end qpcBefore=100742313789 qpcAfter=100742799718 exit 0 (0x00000000): 
+11:56:38.259  qpc=100742817843  Load exit code 0
+11:56:38.265  qpc=100742872345  Load info: pid=9056;tid=6164;tid2=6164;affinity=0x4;qpcFreq=10000000;qpcStart=100641882482;qpcEnd=100741888425;elapsedMs=10000;threadCpuMs=9578
+11:56:38.283  qpc=100743050365  Load checks passed: PID 9056, TID 6164, affinity 0x4, QPC time 10000.6 ms, TID CPU 9578 ms
+11:56:41.331  qpc=100773535681  marker cal-idle2-end qpcBefore=100773055937 qpcAfter=100773534828 exit 0 (0x00000000): 
+11:56:41.333  qpc=100773554140  Cleanup 1/6: own affinity 0xFFFF, restored True
+11:56:41.339  qpc=100773611130  Cleanup 2/6: load process already exited.
+11:56:41.342  qpc=100773648211  Cleanup 3/6: nothing to verify.
+11:56:42.352  qpc=100783747747  Cleanup 4/6: wpr -stop exit 0 (0x00000000) -> C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361\pmc-cal.etl: Press Ctrl+C to cancel the stop operation. | The trace was successfully saved.
+11:56:42.353  qpc=100783757914  Cleanup 5/6: no cancel needed.
+11:56:42.388  qpc=100784108793  WPR instance PmcCal-b3641361 [after cleanup]: not-recording (wpr -status -instancename exit 0 (0x00000000): Microsoft Windows Performance Recorder Version 10.0.26100 (CoreSystem) | Copyright (c) 2024 Microsoft Corporation. All rights reserved. | WPR is not recording)
+11:56:42.505  qpc=100785279259  NT Kernel Logger [after cleanup]: stopped (session list ok True, exit 0 (0x00000000), listed False; logman query "NT Kernel Logger" -ets exit -2144337918 (0x80300002))
+11:56:42.614  qpc=100786367184  Cleanup 6/6 a) own WPR instance: not-recording
+11:56:42.615  qpc=100786376969  Cleanup 6/6 b) NT Kernel Logger: stopped
+11:56:42.620  qpc=100786421427  Cleanup 6/6 c) logman session diff: cleared; identified after start: WPR_initiated_PmcCal-b3641361_WPR System Collector; still present: none
+11:56:42.624  qpc=100786464481  Cleanup 6/6: affinityRestored True, loadProcessGone True, stop True, cancelAttempted False, cancelSucceeded False, cleanupSucceeded True
+11:56:42.635  qpc=100786572392  ETL: C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361\pmc-cal.etl, 24117248 bytes
+11:56:42.638  qpc=100786603874  Phase cal-idle1-start: qpcBefore=100599629508 qpcAfter=100600096799 markerExit=0
+11:56:42.640  qpc=100786628554  Phase cal-load-start-LP2: qpcBefore=100630142940 qpcAfter=100630628872 markerExit=0
+11:56:42.645  qpc=100786672274  Phase cal-load-end: qpcBefore=100742313789 qpcAfter=100742799718 markerExit=0
+11:56:42.649  qpc=100786716037  Phase load-process: qpcStart=100641882482 qpcEnd=100741888425 qpcMs=10000.594 (spawn qpc 100630638881, exit seen qpc 100742312630)
+11:56:42.653  qpc=100786758031  Phase cal-idle2-end: qpcBefore=100773055937 qpcAfter=100773534828 markerExit=0
+11:56:42.658  qpc=100786800647  recordingStarted True, loadSucceeded True, recordingStopSucceeded True, etlValidated True, markerFailures 0
+11:56:42.662  qpc=100786844742  captureSucceeded True, cleanupSucceeded True (own instance not-recording, kernel logger stopped, logman diff cleared)
+11:56:42.666  qpc=100786888605  Result OK
+11:56:42.671  qpc=100786931850  xperf not found: no text output.
+11:56:42.675  qpc=100786974667  Counter data presence is NOT proven by wpr -start success. Verify it in the ETL (analysis rules 1 to 7).
+11:56:42.679  qpc=100787017119  Done. Send pmc-cal-log.txt and load-info.txt from C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361

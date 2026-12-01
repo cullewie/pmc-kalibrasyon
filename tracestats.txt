@@ -1,0 +1,24 @@
+Number of Processors : 16
+CPU Speed            : 4700 MHz
+OS Version           : 10.00.00.00
+OS Build Number      : 26300
+Clock type           : PerfCounter
+Boot time            : 2026/12/01:06:08:44.5000000
+Native Pointer Size  : 8 (64bit)
+Start time (UTC)     : 2026/12/01:08:56:23.7095184
+End time (UTC)       : 2026/12/01:08:56:41.8000512  (+         0:00:00:18.0905328)
+Total # Lost Buffers : 0
+Total # Lost Events  : 0
+
+Number of Traces     : 1
+
+Trace name: C:\Users\<user>\Desktop\pmc-kalibrasyon\run-20261201-115623-480-b3641361\pmc-cal.etl
+    Log file mode        : Sequential Relogged
+    Pointer size         : 8 (64bit)
+    Start time (UTC)     : 2026/12/01:08:56:23.7095184
+    End time (UTC)       : 2026/12/01:08:56:41.8000512  (+         0:00:00:18.0905328)
+    Start time (Local)   : 2026/12/01:11:56:23.7095184
+    End time (Local)     : 2026/12/01:11:56:41.8000512
+    # Lost Buffers       : 0
+    # Lost Events        : 0
+
